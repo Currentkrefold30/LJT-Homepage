@@ -9,7 +9,7 @@ redirect_from:
 
 ## About
 
-I am a first-year PhD candidate in the [HKUST NLP Group](https://hkust.edu.hk/), working with Professor Junxian He. My research focuses on natural language processing and machine learning. My research interests include:
+I am a first-year PhD candidate in the HKUST NLP Group, working with Professor Junxian He. My research focuses on natural language processing and machine learning. My research interests include:
 
 - LLM reasoning and reinforcement learning
 - Hallucination in vision-language models
